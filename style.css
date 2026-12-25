@@ -422,3 +422,78 @@ h1 i{font-style:normal}
     .growth{bottom:30%}
   }
 }
+
+
+/* Animate only decorative layers around the five campaign summaries. */
+@property --rim-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes rim-turn { to { --rim-angle: 360deg } }
+@keyframes metric-glint { to { transform: translateX(400%) } }
+@keyframes accent-draw { from { scale: 0 1 } }
+@media (prefers-reduced-motion:no-preference) {
+  .client {
+    --phase: 0s;
+    --light: #bb91ff;
+  }
+  .client:nth-child(2) { --phase: -2s }
+  .client:nth-child(3) { --phase: -4s }
+  :root[data-theme="light"] .client { --light: #7137dc }
+  @supports (mask-composite:exclude) {
+    .client::before {
+      content:"";
+      position:absolute;
+      inset:-1px;
+      border-radius:inherit;
+      padding:2px;
+      pointer-events:none;
+      background:conic-gradient(from var(--rim-angle),transparent 5%,#9155ff88 19%,var(--light) 24%,transparent 25% 54%,#9155ff88 68%,var(--light) 74%,transparent 75%);
+      mask:linear-gradient(black 0 0) content-box,linear-gradient(black 0 0);
+      mask-composite:exclude;
+      opacity:.76;
+      transition:opacity .35s;
+      animation:rim-turn 11s linear var(--phase) infinite paused;
+    }
+    .client.in-view::before { animation-play-state:running }
+    .client:is(:hover,:focus-within)::before { opacity:1 }
+  }
+  .client:is(:hover,:focus-within) {
+    border-color:var(--accent);
+    box-shadow:0 14px 46px -16px #844bff66,inset 0 0 32px #9155ff12;
+  }
+  .client .gsc { position:relative }
+  .client .gsc::after {
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    height:3px;
+    width:32%;
+    background:linear-gradient(90deg,transparent,#9564ff,#e6d7ff,transparent);
+    transform:translateX(-100%);
+    pointer-events:none;
+  }
+  .client.in-view .gsc::after { animation:metric-glint 3.6s ease-in-out var(--phase) infinite }
+  .client h3::after {
+    content:"";
+    display:block;
+    height:3px;
+    width:56px;
+    margin-top:8px;
+    border-radius:3px;
+    transform-origin:left;
+    background:linear-gradient(90deg,#8d51ff,var(--light));
+    transition:width .55s ease;
+  }
+  .client.in-view h3::after { animation:accent-draw .85s ease-out }
+  .client:is(:hover,:focus-within) h3::after { width:100% }
+  .client a.site::after {
+    content:"↗";
+    display:inline-block;
+    margin-left:.45em;
+    transition:transform .35s;
+  }
+  .client:is(:hover,:focus-within) a.site::after { transform:translate(4px,-4px) }
+}

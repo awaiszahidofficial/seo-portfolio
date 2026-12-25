@@ -167,6 +167,14 @@
   }
 
   if (!('IntersectionObserver' in window)) return;
+  // Pause offscreen effects without hiding or transforming the card contents.
+  const cardObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.classList.toggle('in-view', entry.isIntersecting);
+    }
+  });
+  document.querySelectorAll('.client').forEach(card => cardObserver.observe(card));
+
   const observer = new IntersectionObserver(entries => {
     let delay = 0;
     for (const entry of entries) {
