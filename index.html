@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Awais | SEO Specialist, Local SEO and Google Business Profile Expert</title>
 <meta name="description" content="Muhammad Awais is an SEO specialist for local service businesses in the US and Canada. Local SEO, Google Business Profile, link building and keyword research, with real client results.">
 <link rel="canonical" href="https://awaiszahidofficial.github.io/seo-portfolio/">
-<meta name="theme-color" content="#F7F5F0">
+<meta name="theme-color" content="#0a0912">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://awaiszahidofficial.github.io/seo-portfolio/">
@@ -16,16 +16,13 @@
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 
 <script>
-/* Choose the theme before first paint: saved choice, else the visitor's system setting, else light */
-(function(){try{var t=localStorage.getItem('theme');
-if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';
-if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+try {
+  if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+} catch (e) {}
 </script>
 
 <script type="application/ld+json">
@@ -38,7 +35,7 @@ if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   "image": "https://awaiszahidofficial.github.io/seo-portfolio/assets/awais.jpg",
   "email": "awaiszahid322@gmail.com",
   "areaServed": ["United States", "Canada"],
-  "founder": { "@type": "Person", "name": "Muhammad Awais", "jobTitle": "SEO Specialist", "worksFor": { "@type": "Organization", "name": "NextKey Technologies" } },
+  "founder": { "@type": "Person", "name": "Muhammad Awais", "jobTitle": "Freelance SEO Specialist" },
   "knowsAbout": ["Local SEO", "Google Business Profile", "Link building", "Keyword research", "Citation building"]
 }
 </script>
@@ -72,7 +69,7 @@ if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <section class="hero wrap">
   <div class="hero-copy">
     <p class="role">SEO specialist for local service businesses in the US and Canada</p>
-    <h1>I help local businesses get found on Google.</h1>
+    <h1><span>I help local</span> <span>businesses get</span> <span>found on <em>Google<svg aria-hidden="true" viewBox="0 0 240 20"><path pathLength="1" d="M2 17Q104 -5 236 9Q239 10 235 11Q110 6 2 19Z"/></svg></em>.</span></h1>
     <p class="lead">I'm Muhammad Awais. I work on local SEO, Google Business Profile and link building. The numbers on this page come from real client campaigns.</p>
     <div class="actions">
       <a class="btn" href="#contact">Let's work together</a>
@@ -81,27 +78,42 @@ if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </div>
 
   <figure class="id-card">
-    <img src="assets/awais.jpg" alt="Portrait of Muhammad Awais, SEO specialist" width="720" height="955">
+    <div class="orbit" aria-hidden="true"></div>
+    <div class="portrait"><img src="assets/awais.jpg" alt="Portrait of Muhammad Awais, SEO specialist" width="720" height="955"></div>
+    <div class="float google" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" stroke-width="8">
+        <path stroke="#ea4335" d="M8 16A18 18 0 0 1 36 10.6"/>
+        <path stroke="#fbbc05" d="M8 15.7A18 18 0 0 0 8 32.3"/>
+        <path stroke="#34a853" d="M8 32A18 18 0 0 0 36 37.4"/>
+        <path stroke="#4285f4" d="M35 38.2Q42 33 42 24H24"/>
+      </svg>
+    </div>
+    <div class="float growth" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 25L17 13L26 20L41 5M30 5H41V16"/>
+        <path d="M9 40V34M19 40V26M29 40V30M39 40V22" stroke-width="5"/>
+      </svg>
+    </div>
     <figcaption>
       <b>Muhammad Awais</b>
-      <span>SEO Specialist at NextKey Technologies</span>
+      <span>Freelance SEO Specialist</span>
     </figcaption>
   </figure>
 </section>
 
 <section class="wrap band-wrap" aria-label="Highlights">
   <div class="band">
-    <div class="stat"><b>6</b><small>#1 rankings won for clients</small></div>
-    <div class="stat"><b>5</b><small>client websites featured below</small></div>
-    <div class="stat"><b>158k</b><small>impressions in one month, best client</small></div>
-    <div class="stat"><b>2,686</b><small>clicks in that same month</small></div>
+    <div class="stat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H3Q3 12 9 12M16 4H21Q21 12 15 12M8 3H16V9Q16 15 12 15T8 9ZM12 15V21M7 21H17"/></svg><b>6</b><small>#1 rankings won for clients</small></div>
+    <div class="stat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2C6 7 6 17 12 22C18 17 18 7 12 2"/></svg><b>5</b><small>client websites featured below</small></div>
+    <div class="stat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12Q12 -5 23 12Q12 29 1 12ZM15.5 12A3.5 3.5 0 1 1 8.5 12A3.5 3.5 0 1 1 15.5 12"/></svg><b>158k</b><small>impressions in one month, best client</small></div>
+    <div class="stat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 9L21 14L16 16L14 21ZM3 3L5 5M2 10H5M10 2V5M3 17L5 15M15 5L17 3"/></svg><b>2,686</b><small>clicks in that same month</small></div>
   </div>
 </section>
 
 <section id="about" class="sec wrap split">
   <h2>About</h2>
   <div class="prose">
-    <p class="big-p">I'm an SEO specialist at NextKey Technologies. Most of my clients are local service businesses in the US and Canada, like garage door companies, carpet cleaners and contractors.</p>
+    <p class="big-p">I'm a freelance SEO specialist. Most of my clients are local service businesses in the US and Canada, like garage door companies, carpet cleaners and contractors.</p>
     <p>My work is local SEO, Google Business Profile and off-page link building. For a local business, the map pack often matters as much as the regular results, so I plan for both.</p>
     <p>I keep it practical. I look at what is already working for your competitors, fix what needs fixing, and share the Search Console numbers so you can check the progress yourself.</p>
     <p class="note">Based in Pakistan. Working with clients in the US and Canada.</p>
@@ -298,11 +310,10 @@ if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
     <h2>Have a project in mind? Let's talk about your search visibility.</h2>
     <p class="sub">Send your website and the area you serve. I reply within a day with a short note on what's realistic.</p>
     <p class="cl"><span>Email</span><a href="mailto:awaiszahid322@gmail.com">awaiszahid322@gmail.com</a></p>
-    <p class="cl"><span>WhatsApp</span><a href="https://wa.me/923104811187" target="_blank" rel="noopener">+92 310 4811187</a></p>
+    <p class="cl"><span>WhatsApp</span><a id="whatsapp" href="https://wa.me/923104811187" target="_blank" rel="noopener">+92 310 4811187</a></p>
   </div>
 
-  <!-- To receive messages without an email app: create a free form at formspree.io and paste its URL into data-endpoint below. -->
-  <form id="form" data-endpoint="" novalidate>
+  <form id="form" novalidate>
     <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
     <label>Your name <input name="name" required autocomplete="name"></label>
     <label>Email <input type="email" name="email" required autocomplete="email"></label>
@@ -317,7 +328,7 @@ if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
       </select>
     </label>
     <label>Message <textarea name="message" rows="4" required></textarea></label>
-    <button class="btn" type="submit">Send message</button>
+    <button class="btn" type="submit">Continue on WhatsApp</button>
     <p class="status" id="status" role="status" aria-live="polite"></p>
   </form>
 </section>

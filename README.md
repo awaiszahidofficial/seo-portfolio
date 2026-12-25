@@ -25,10 +25,7 @@ If you use a custom domain or a different repository name, update the URL in `in
 
 ## Contact form
 
-GitHub Pages is static, so it cannot receive form posts by itself.
-
-- **Default:** the form opens an email draft addressed to `awaiszahid322@gmail.com`.
-- **Optional, no email app needed:** create a free form at [formspree.io](https://formspree.io), then paste its URL into the `data-endpoint=""` attribute on the `<form id="form">` tag in `index.html`.
+The contact form opens a WhatsApp draft using the number in the WhatsApp link in index.html. Visitors review the draft and press Send in WhatsApp.
 
 ## Updating content
 
