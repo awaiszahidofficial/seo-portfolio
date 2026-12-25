@@ -272,7 +272,8 @@ h2::before{content:"";display:block;width:45px;height:5px;border-radius:10px;bac
 h3{letter-spacing:-.035em}
 .svc,.client,.steps li,.faq summary,.shot img{transition:.4s}
 .svc:hover{padding-inline:2%;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:16px}
-.client:hover,.steps li:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:var(--shadow)}
+.client:hover,.steps li:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.steps li:hover{transform:translateY(-6px)}
 .shot:hover img{transform:scale(1.025)}
 .steps li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem;overflow:hidden}
 .steps .num{font-weight:800;font-size:2.6rem;letter-spacing:-.06em}
@@ -404,7 +405,8 @@ h1 i{font-style:normal}
   .client,.steps li,.svc,.stat{position:relative}
   .client::after,.steps li::after,.svc::after,.stat::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;background:radial-gradient(230px circle at var(--mx) var(--my),#a371ff30,transparent)}
   .client:hover::after,.steps li:hover::after,.svc:hover::after,.stat:hover::after{opacity:1}
-  .client,.steps li{transition:transform .23s ease-out,border-color .4s,box-shadow .4s}
+  .client{transition:border-color .4s,box-shadow .4s}
+  .steps li{transition:transform .23s ease-out,border-color .4s,box-shadow .4s}
   .svc-body li,.focus li,.kw li,.logos a{transition:transform .3s,color .3s}
   .svc-body li:hover,.focus li:hover,.kw li:hover,.logos a:hover{transform:translateX(6px);color:var(--accent)}
   .steps li:hover::before{width:100%;transition:width .65s}

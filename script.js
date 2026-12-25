@@ -179,6 +179,8 @@
       if (reduced.matches) continue;
       element.style.setProperty('--delay', delay + 'ms');
       element.classList.add('appearing');
+      // Keep result metrics stable when the card crosses the viewport edge.
+      if (element.matches('.client, .gt')) observer.unobserve(element);
       delay = Math.min(delay + 85, 340);
       if (element.matches('.stat, .gt') && !element.dataset.counted) {
         element.dataset.counted = 'true';
@@ -226,8 +228,8 @@
       card.style.setProperty('--my', y * 100 + '%');
       if (card.matches('.btn')) {
         card.style.translate = (x - .5) * 16 + 'px ' + (y - .5) * 10 + 'px';
-      } else if (card.matches('.client, .steps li')) {
-        const angle = card.matches('.client') ? 4 : 10;
+      } else if (card.matches('.steps li')) {
+        const angle = 10;
         card.style.transform = 'perspective(1100px) translateY(-6px) rotateX(' +
           (.5 - y) * angle + 'deg) rotateY(' + (x - .5) * angle + 'deg)';
       }
