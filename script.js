@@ -179,16 +179,14 @@
       if (reduced.matches) continue;
       element.style.setProperty('--delay', delay + 'ms');
       element.classList.add('appearing');
-      // Keep result metrics stable when the card crosses the viewport edge.
-      if (element.matches('.client, .gt')) observer.unobserve(element);
       delay = Math.min(delay + 85, 340);
-      if (element.matches('.stat, .gt') && !element.dataset.counted) {
+      if (element.matches('.stat') && !element.dataset.counted) {
         element.dataset.counted = 'true';
         count(element.querySelector('b'));
       }
     }
   });
-  document.querySelectorAll('.stat, .sec h2, .prose p, .svc, .client, .steps li, .why li, .faq details, .contact form, .logos, .gt, .shot, .cl, .svc-body li, .kw li, .focus li, form label')
+  document.querySelectorAll('.stat, .sec h2, .prose p, .svc, .steps li, .why li, .faq details, .contact form, .logos, .cl, .svc-body li, form label')
     .forEach(element => observer.observe(element));
 })();
 

@@ -399,16 +399,17 @@ h1 i{font-style:normal}
   /* Alternate directions across sections and stagger the contents of each card. */
   .svc:nth-child(even),.why li:nth-child(even),.faq details:nth-child(even),.prose p{--slide:55px}
   .svc.appearing,.prose p.appearing,.why li.appearing,.faq details.appearing,.cl.appearing{animation-name:side-in}
-  .steps li.appearing,.client.appearing,.contact form.appearing{animation-name:unfold;transform-origin:center top}
-  .shot.appearing,h2.appearing{animation-name:wipe-in;animation-duration:1s}
-  .gt.appearing,.svc-body li.appearing,.focus li.appearing,.kw li.appearing{animation-name:word-in;animation-duration:.72s}
+  .steps li.appearing,.contact form.appearing{animation-name:unfold;transform-origin:center top}
+  h2.appearing{animation-name:wipe-in;animation-duration:1s}
+  .svc-body li.appearing{animation-name:word-in;animation-duration:.72s}
   .client,.steps li,.svc,.stat{position:relative}
   .client::after,.steps li::after,.svc::after,.stat::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;background:radial-gradient(230px circle at var(--mx) var(--my),#a371ff30,transparent)}
   .client:hover::after,.steps li:hover::after,.svc:hover::after,.stat:hover::after{opacity:1}
   .client{transition:border-color .4s,box-shadow .4s}
   .steps li{transition:transform .23s ease-out,border-color .4s,box-shadow .4s}
   .svc-body li,.focus li,.kw li,.logos a{transition:transform .3s,color .3s}
-  .svc-body li:hover,.focus li:hover,.kw li:hover,.logos a:hover{transform:translateX(6px);color:var(--accent)}
+  .focus li:hover,.kw li:hover{color:var(--accent)}
+  .svc-body li:hover,.logos a:hover{transform:translateX(6px);color:var(--accent)}
   .steps li:hover::before{width:100%;transition:width .65s}
   .steps .num{display:inline-block;transition:transform .55s}
   .steps li:hover .num{transform:rotateY(360deg)}
